@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Photography Portfolio</title>
+    <style>
+        /* Very minimal CSS */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            text-align: center;
+            padding: 20px;
+            background: #222;
+            color: white;
+        }
+        nav {
+            text-align: center;
+            padding: 10px;
+            background: #f0f0f0;
+        }
+        nav a {
+            margin: 0 10px;
+            text-decoration: none;
+            color: #333;
+        }
+        h2 {
+            text-align: center;
+            margin-top: 30px;
+        }
+        .section {
+            padding: 10px 20px;
+        }
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+        }
+        .gallery-item {
+            border: 1px solid #ccc;
+            padding: 5px;
+            width: 200px;
+            text-align: center;
+            font-size: 14px;
+        }
+        .gallery-item img {
+            max-width: 100%;
+            height: auto;
+        }
+        form {
+            max-width: 400px;
+            margin: 0 auto 30px auto;
+            padding: 10px;
+            border: 1px solid #ccc;
+        }
+        label {
+            display: block;
+            margin-top: 10px;
+            font-size: 14px;
+        }
+        input, textarea, select {
+            width: 100%;
+            padding: 5px;
+            margin-top: 5px;
+            box-sizing: border-box;
+        }
+        button {
+            margin-top: 10px;
+            padding: 8px 15px;
+        }
+        footer {
+            text-align: center;
+            padding: 10px;
+            font-size: 13px;
+            background: #f0f0f0;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Alex Smith Photography</h1>
+        <p>Capturing moments, one click at a time.</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#weddings">Weddings</a>
+        <a href="#portraits">Portraits</a>
+        <a href="#nature">Nature</a>
+        <a href="#book">Book a Session</a>
+    </nav>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <h2>About Me</h2>
+        <p>
+            Hi, I’m Alex, a freelance photographer based in your city. 
+            I specialize in weddings, portraits, and nature photography. 
+            I love turning real moments into lifelong memories.
+        </p>
+    </section>
+
+    <!-- Weddings Section -->
+    <section id="weddings" class="section">
+        <h2>Wedding Photography</h2>
+        <div class="gallery">
+            <div class="gallery-item">
+                <img src="https://via.placeholder.com/200x130?text=Wedding+1" alt="Wedding Photo 1">
+                <p>Outdoor ceremony moments.</p>
+            </div>
+            <div class="gallery-item">
+                <img src="https://via.placeholder.com/200x130?text=Wedding+2" alt="Wedding Photo 2">
+                <p>First dance memories.</p>
+            </div>
+            <div class="gallery-item">
+                <img src="https://via.placeholder.com/200x130?text=Wedding+3" alt="Wedding Photo 3">
+                <p>Candid bridal portraits.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portraits Section -->
+    <section id="portraits" class="section">
+        <h2>Portrait Photography</h2>
+        <div class="gallery">
+            <div class="gallery-item">
+                <img src="https://via.placeholder.com/200x130?text=Portrait+1" alt="Portrait 1">
+                <p>Studio portrait session.</p>
+            </div>
+            <div class="gallery-item">
+                <img src="https://via.placeholder.com/200x130?text=Portrait+2" alt="Portrait 2">
+                <p>Natural light portraits.</p>
+            </div>
+            <div class="gallery-item">
+                <img src="https://via.placeholder.com/200x130?text=Portrait+3" alt="Portrait 3">
+                <p>Creative close-up shots.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nature Section -->
+    <section id="nature" class="section">
+        <h2>Nature Photography</h2>
+        <div class="gallery">
+            <div class="gallery-item">
+                <img src="https://via.placeholder.com/200x130?text=Nature+1" alt="Nature 1">
+                <p>Sunset over the hills.</p>
+            </div>
+            <div class="gallery-item">
+                <img src="https://via.placeholder.com/200x130?text=Nature+2" alt="Nature 2">
+                <p>Forest walk in autumn.</p>
+            </div>
+            <div class="gallery-item">
+                <img src="https://via.placeholder.com/200x130?text=Nature+3" alt="Nature 3">
+                <p>Calm lake reflections.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="book" class="section">
+        <h2>Book a Session</h2>
+        <p style="text-align:center;">
+            Fill out the form below to request a photography session.
+        </p>
+        <form>
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name">
+
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email">
+
+            <label for="phone">Phone Number:</label>
+            <input type="text" id="phone" name="phone">
+
+            <label for="type">Type of Session:</label>
+            <select id="type" name="type">
+                <option>Wedding</option>
+                <option>Portrait</option>
+                <option>Nature</option>
+                <option>Event</option>
+            </select>
+
+            <label for="date">Preferred Date:</label>
+            <input type="date" id="date" name="date">
+
+            <label for="message">Additional Details:</label>
+            <textarea id="message" name="message" rows="4"></textarea>
+
+            <button type="submit">Submit Request</button>
+        </form>
+    </section>
+
+    <footer>
+        &copy; 2025 Alex Smith Photography | Contact: email@example.com
+    </footer>
+
+</body>
+</html>
